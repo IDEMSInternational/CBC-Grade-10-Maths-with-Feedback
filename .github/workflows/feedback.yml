@@ -1,3 +1,5 @@
+# Handles feedback sent from the book's site: labels the issue and thanks the sender, or adds a person's later
+# feedback to their first issue. The steps are in IDEMSInternational/feedback-tool (action/).
 name: Handle website feedback
 on:
   issues:
@@ -9,10 +11,4 @@ jobs:
     if: startsWith(github.event.issue.title, '[feedback]')
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-      - run: node .github/scripts/feedback.js
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - uses: IDEMSInternational/feedback-tool/action@4e50ad1d51e6f9f034effd16c499b6952ac89bb6
