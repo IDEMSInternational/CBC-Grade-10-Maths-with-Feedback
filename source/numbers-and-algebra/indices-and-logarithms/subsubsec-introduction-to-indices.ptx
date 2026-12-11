@@ -119,7 +119,7 @@
             <term>Instruction:</term>
         </p>
         <p xml:id="auto_arkpp9dw">
-            Form groups of <m>2</m> or <m>-3</m> students.
+            Form groups of <m>2</m> or <m>3</m> students.
         </p>
         <p xml:id="auto_6c6hv3ol">
             <ul xml:id="auto_k3xqc26e">
@@ -394,7 +394,7 @@
             </md>
             Where:
             <ul>
-                <li xml:id="auto_yqd94vtr"><m>m</m> is a number greater than or equal to 1 and less than 10, called the <term>mantissa</term></li>
+                <li xml:id="auto_yqd94vtr"><m>m</m> is a number greater than or equal to 1 and less than 10, called the <term>coefficient</term> (do not confuse this with the <em>mantissa</em> of a logarithm, which you will meet later)</li>
                 <li xml:id="auto_l08tgkfd"><m>n</m> is an integer, called the <term>exponent</term></li>
             </ul>
         </p>
@@ -476,6 +476,18 @@
         </introduction>
 
         <stack label="express-cube-index" source="stack/top/1-0-Numbers-Algebra/Indices-and-Logarithms/Indices/Expressing-Numbers-in-Index-Form/Expressing-cube-power-results-in-index-form.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-evaluating-a-power">
+        <stack label="stk-evaluating-a-power" source="stack/top/1-0-Numbers-Algebra/Indices-and-Logarithms/Indices/Expressing-Numbers-in-Index-Form/Evaluating-a-power.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-writing-repeated-factors-in-index-form">
+        <stack label="stk-writing-repeated-factors-in-index-form" source="stack/top/1-0-Numbers-Algebra/Indices-and-Logarithms/Indices/Expressing-Numbers-in-Index-Form/Writing-repeated-factors-in-index-form.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-base-and-index-of-a-power">
+        <stack label="stk-base-and-index-of-a-power" source="stack/top/1-0-Numbers-Algebra/Indices-and-Logarithms/Indices/Expressing-Numbers-in-Index-Form/Base-and-index-of-a-power.xml"/>
     </exercise>
     <exercises xml:id="exercises-indicies-intro">
         <exercise xml:id="auto_tlp0ss1t">

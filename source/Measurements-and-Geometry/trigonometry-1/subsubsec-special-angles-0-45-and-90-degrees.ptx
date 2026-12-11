@@ -365,6 +365,14 @@
                 <mrow> \cos\,45^\circ=\amp \frac{1}{\sqrt{2}}</mrow>
                 <mrow> \tan\,45^\circ=\amp 1</mrow>
             </md>
+            (<m>\frac{1}{\sqrt{2}}</m> can also be written as <m>\frac{\sqrt{2}}{2}</m>.)
+        </p>
+        <p>
+            <alert>The angles <m>0^\circ</m> and <m>90^\circ</m>.</alert> Imagine a right-angled triangle with hypotenuse <m>1</m>. As the angle <m>\theta</m> shrinks towards <m>0^\circ</m>, the opposite side shrinks to <m>0</m> and the adjacent side grows to <m>1</m>; as <m>\theta</m> grows towards <m>90^\circ</m>, the opposite side grows to <m>1</m> and the adjacent side shrinks to <m>0</m>. So
+            <md>
+                <mrow> \sin 0^\circ = 0, \quad \cos 0^\circ = 1, \quad \tan 0^\circ = 0 </mrow>
+                <mrow> \sin 90^\circ = 1, \quad \cos 90^\circ = 0, \quad \tan 90^\circ \text{ is undefined (we cannot divide by } 0) </mrow>
+            </md>
         </p>
         </insight>
 
@@ -571,6 +579,18 @@
 
             <stack label="divider-arm-length-45" source="stack/top/2-0-Measurement-Geometry/2-4-Trigonometry-1/2-4-3-Trigonometric-ratios-of-Special-Angles-30-45-and-60/2-4-3-1-Tangent-Cosine-and-Sine-of-45/Determining-the-Length-of-a-Divider-Arm-from-Vertical-Height.xml"/>
         </exercise>
+
+    <exercise xml:id="ex-ratios-of-0-and-90-degrees">
+        <stack label="stk-ratios-of-0-and-90-degrees" source="stack/top/2-0-Measurement-Geometry/2-4-Trigonometry-1/2-4-3-Trigonometric-ratios-of-Special-Angles-30-45-and-60/2-4-3-1-Tangent-Cosine-and-Sine-of-45/Ratios-of-0-and-90-degrees.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-legs-of-an-isosceles-right-angled-triangle">
+        <stack label="stk-legs-of-an-isosceles-right-angled-triangle" source="stack/top/2-0-Measurement-Geometry/2-4-Trigonometry-1/2-4-3-Trigonometric-ratios-of-Special-Angles-30-45-and-60/2-4-3-1-Tangent-Cosine-and-Sine-of-45/Legs-of-an-isosceles-right-angled-triangle.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-evaluating-expressions-with-45-degrees">
+        <stack label="stk-evaluating-expressions-with-45-degrees" source="stack/top/2-0-Measurement-Geometry/2-4-Trigonometry-1/2-4-3-Trigonometric-ratios-of-Special-Angles-30-45-and-60/2-4-3-1-Tangent-Cosine-and-Sine-of-45/Evaluating-expressions-with-45-degrees.xml"/>
+    </exercise>
         
             <!-- Simple exercises for exact values at 0°, 45° and 90° -->
             <exercises xml:id="exercises-special-angles-exact-values">

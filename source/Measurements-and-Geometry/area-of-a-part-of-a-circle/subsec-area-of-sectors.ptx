@@ -335,7 +335,7 @@
             <term>Minor sector</term> is one whose area is less than a half of the area of the circle.
         </p>
         <p xml:id="auto_gkwpw70i">
-            <term>Major sector</term> is onewhose area is greater than a half of the 
+            <term>Major sector</term> is one whose area is greater than a half of the 
             area of the circle.
         </p>
         <p xml:id="auto_sve1kqni">
@@ -480,7 +480,7 @@
             </p>
              <p xml:id="auto_mr71cxh3">
                 <md>
-                    <mrow> \text{Area}\amp \frac{45}{360} \times 3.142 \times  ( 10^2)</mrow>
+                    <mrow> \text{Area}=\amp \frac{45}{360} \times 3.142 \times  ( 10^2)</mrow>
                     <mrow> =\amp \frac{1}{8} \times 3.142 \times 100 </mrow>
                     
                     <mrow> =\amp  39.275 \,cm^2</mrow>
@@ -745,7 +745,7 @@
         <exercise>
             <statement>
                 <p>
-                    A sector has an angle of <m>\frac{\pi}{3}</m> radians and a radius of <m>8 \,cm</m>. Find its area.
+                    (Extension) A sector has an angle of <m>\frac{\pi}{3}</m> radians and a radius of <m>8 \,cm</m>. Find its area. (Hint: <m>\pi</m> radians <m>= 180^\circ</m>.)
                 </p>
             </statement>
            <answer>
@@ -763,6 +763,18 @@
 
     <exercise  label="ex-calculating-the-area-of-a-sector">
         <stack label="stk-calculating-the-area-of-a-sector" source="stack/top/2-0-Measurement-Geometry/2-6-Area-of-a-Part-of-a-Circle/2-6-2-Area-of-a-Sector-of-a-Circle/Calculating-the-area-of-a-sector.xml" />
+    </exercise>
+
+    <exercise xml:id="ex-area-of-a-major-sector">
+        <stack label="stk-area-of-a-major-sector" source="stack/top/2-0-Measurement-Geometry/2-6-Area-of-a-Part-of-a-Circle/2-6-2-Area-of-a-Sector-of-a-Circle/Area-of-a-major-sector.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-radius-of-a-sector-from-its-area">
+        <stack label="stk-radius-of-a-sector-from-its-area" source="stack/top/2-0-Measurement-Geometry/2-6-Area-of-a-Part-of-a-Circle/2-6-2-Area-of-a-Sector-of-a-Circle/Radius-of-a-sector-from-its-area.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-area-of-a-slice-of-pizza">
+        <stack label="stk-area-of-a-slice-of-pizza" source="stack/top/2-0-Measurement-Geometry/2-6-Area-of-a-Part-of-a-Circle/2-6-2-Area-of-a-Sector-of-a-Circle/Area-of-a-slice-of-pizza.xml"/>
     </exercise>
 
     <axiom component="lesson-plan">

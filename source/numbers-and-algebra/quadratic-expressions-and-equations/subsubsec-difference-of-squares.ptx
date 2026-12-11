@@ -376,7 +376,7 @@
                                     <p xml:id="auto_8bwrsp9n"><em>Rewrite as squares:</em> <m>(3a)^2 - (2b)^2</m></p>
                                 </li>
                                 <li xml:id="auto_si6cxizi">
-                                    <p xml:id="auto_m8jslvx7"><em>Identify <m>a</m> and <m>b</m>:</em> Here, <m>a = 3a</m> and <m>b = 2b</m>.</p>
+                                    <p xml:id="auto_m8jslvx7"><em>Identify <m>a</m> and <m>b</m>:</em> Here the first term is <m>3a</m> and the second is <m>2b</m> (they play the roles of <m>a</m> and <m>b</m> in the identity).</p>
                                 </li>
                                 <li xml:id="auto_bw1bt9rm">
                                     <p xml:id="auto_fh17bz8a"><em>Apply Identity:</em> <m>(3a - 2b)(3a + 2b)</m></p>
@@ -399,6 +399,18 @@
     <exercise xml:id="ex-factorising-a-quadratic-expression-using-the-difference-of-squar">
         <!--<title></title>-->
         <stack label="stk-factorising-a-quadratic-expression-using-the-difference-of-squar" source="stack/top/1-0-Numbers-Algebra/Quadratic-Expressions-and-Equations-1/Quadratic-Identities/Difference-of-Squares/Factorising-a-quadratic-expression-using-the-difference-of-squar.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-difference-of-squares-with-a-common-factor">
+        <stack label="stk-difference-of-squares-with-a-common-factor" source="stack/top/1-0-Numbers-Algebra/Quadratic-Expressions-and-Equations-1/Quadratic-Identities/Difference-of-Squares/Difference-of-squares-with-a-common-factor.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-evaluating-using-difference-of-squares">
+        <stack label="stk-evaluating-using-difference-of-squares" source="stack/top/1-0-Numbers-Algebra/Quadratic-Expressions-and-Equations-1/Quadratic-Identities/Difference-of-Squares/Evaluating-using-difference-of-squares.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-difference-of-squares-in-two-variables">
+        <stack label="stk-difference-of-squares-in-two-variables" source="stack/top/1-0-Numbers-Algebra/Quadratic-Expressions-and-Equations-1/Quadratic-Identities/Difference-of-Squares/Difference-of-squares-in-two-variables.xml"/>
     </exercise>
 
     <axiom component="lesson-plan">

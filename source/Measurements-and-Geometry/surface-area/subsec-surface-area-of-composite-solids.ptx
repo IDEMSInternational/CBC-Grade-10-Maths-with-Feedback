@@ -115,7 +115,7 @@
 				<m>\textbf{Tree Model Surface Area}</m>
 			</p>
 			<p xml:id="auto_dw9m04ah">
-				Theme: Modeling a tree using a cylinder \<m>textbf{trunk}</m> and hemisphere <m>\textbf{tree top}</m> or cone <m>\textbf{pine tree top}</m>
+				Theme: Modeling a tree using a cylinder <m>\textbf{trunk}</m> and hemisphere <m>\textbf{tree top}</m> or cone <m>\textbf{pine tree top}</m>
 			</p>
 			<p xml:id="auto_jkk10o50">
 				We  will model a tree trunk as a composite solid, then calculate the total surface area, excluding the part where the top and trunk connect.
@@ -199,7 +199,7 @@
 
 							♦ Lateral area: <m>2 \pi r h</m>
 
-							♦ Bottom circle: <m>\pi r2</m>
+							♦ Bottom circle: <m>\pi r^2</m>
 
 							♦ Do NOT count the top circle — it is covered by the cone
 						</p>
@@ -209,7 +209,7 @@
 							Surface area of cone:
 						</p>
 						<p xml:id="auto_7ae6lvk7">
-							♦ Lateral area: <m>2 \pi r \ell</m>
+							♦ Lateral area: <m>\pi r \ell</m>
 						</p>	
                         <p xml:id="auto_m6vu2sr9">
 						♦ Do NOT count the base of the cone — it is attached to the trunk
@@ -355,7 +355,7 @@
 			</ol>
 		</p>
 		<p xml:id="auto_cocoy649">
-			<term>Scaffolding Strategies to Address Misconceptions:</term>
+			<term>Common mistakes to avoid:</term>
 		</p>
 		<tabular bottom="medium" top="medium" right="medium" left="medium">
 			<row header="yes">
@@ -809,20 +809,12 @@
                 </li>
             </ol>
         </p> -->
-          <exercise xml:id="ex-surface-area-of-a-cylindrical-flower-vase">
-                    <!--<title></title>-->
-                    <stack label="stk-surface-area-of-a-cylindrical-flower-vase" source="stack/top/2-0-Measurement-Geometry/2-7-a-Surface-Area/2-7-9-Surface-Area-in-real-life/Surface-area-of-a-cylindrical-flower-vase.xml"/>
-          </exercise>
 
           <exercise xml:id="ex-surface-area-of-a-storage-box-made-of-a-hemisphere-and-a-cylind">
                     <!--<title></title>-->
                     <stack label="stk-surface-area-of-a-storage-box-made-of-a-hemisphere-and-a-cylind" source="stack/top/2-0-Measurement-Geometry/2-7-Surface-Area/2-7-9-Surface-Area-in-real-life/Surface-area-of-a-storage-box,-made-of-a-hemisphere-and-a-cylind.xml"/>
           </exercise>
 
-            <exercise xml:id="ex-surface-area-of-a-frustum-made-from-a-cone">
-                    <!--<title></title>-->
-                    <stack label="stk-surface-area-of-a-frustum-made-from-a-cone" source="stack/top/2-0-Measurement-Geometry/2-7-a-Surface-Area/2-7-8-Surface-area-of-a-Frustum/Surface-area-of-a-frustum-made-from-a-cone-.xml"/>
-            </exercise>
 
             <exercise  label="ex-finding-the-surface-area-and-capacity-of-a-goblet">
                 <stack label="stk-finding-the-surface-area-and-capacity-of-a-goblet" source="stack/top/2-0-Measurement-Geometry/2-7-Surface-Area-and-Volume-of-Solids/2-7-7-Surface-Area-of-Composite-solids/Finding-the-Surface-Area-and-Capacity-of-a-Goblet.xml" />
@@ -831,6 +823,14 @@
             <exercise  label="ex-determining-the-surface-area-of-an-ice-cream-cone-container">
                 <stack label="stk-determining-the-surface-area-of-an-ice-cream-cone-container" source="stack/top/2-0-Measurement-Geometry/2-7-Surface-Area-and-Volume-of-Solids/2-7-7-Surface-Area-of-Composite-solids/Determining-the-Surface-Area-of-an-Ice-Cream-Cone-Container.xml" />
             </exercise>
+
+    <exercise xml:id="ex-surface-area-of-a-silo-with-a-conical-roof">
+        <stack label="stk-surface-area-of-a-silo-with-a-conical-roof" source="stack/top/2-0-Measurement-Geometry/2-7-Surface-Area-and-Volume-of-Solids/2-7-7-Surface-Area-of-Composite-solids/Surface-area-of-a-silo-with-a-conical-roof.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-surface-area-of-a-capsule">
+        <stack label="stk-surface-area-of-a-capsule" source="stack/top/2-0-Measurement-Geometry/2-7-Surface-Area-and-Volume-of-Solids/2-7-7-Surface-Area-of-Composite-solids/Surface-area-of-a-capsule.xml"/>
+    </exercise>
 
     <axiom component="lesson-plan">
         <title>Differentiation Strategies</title>

@@ -328,8 +328,7 @@
                 <alert>Perpendicular Bisector Method:</alert> Draw segment <m>PP'</m>, draw its perpendicular bisector, repeat for <m>QQ'</m>, the intersection is the centre of rotation.
             </p>
             <p xml:id="auto_xbetz98w">
-                <alert>Misconception Alert:</alert> <q>Rotation about the ORIGIN is simpler. Rotation about other centres requires translation first.</q>
-            </p>
+                <alert>Note:</alert> the coordinate rules in the table apply only to rotations about the <em>origin</em>. For any other centre, use a construction (or move the centre to the origin, rotate, and move back).</p>
         </paragraphs>
         </insight>
 
@@ -395,6 +394,22 @@
             <exercise  label="ex-describing-a-rotation">
                 <stack label="stk-describing-a-rotation" source="stack/top/2-0-Measurement-Geometry/2-3-Rotation/2-3-1-Properties-of-Rotation/Describing-a-rotation.xml" />
             </exercise>
+
+    <exercise xml:id="ex-properties-preserved-by-a-rotation">
+        <stack label="stk-properties-preserved-by-a-rotation" source="stack/top/2-0-Measurement-Geometry/2-3-Rotation/2-3-1-Properties-of-Rotation/Properties-preserved-by-a-rotation.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-distance-from-the-centre-after-rotation">
+        <stack label="stk-distance-from-the-centre-after-rotation" source="stack/top/2-0-Measurement-Geometry/2-3-Rotation/2-3-1-Properties-of-Rotation/Distance-from-the-centre-after-rotation.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-half-turn-about-the-origin">
+        <stack label="stk-half-turn-about-the-origin" source="stack/top/2-0-Measurement-Geometry/2-3-Rotation/2-3-1-Properties-of-Rotation/Half-turn-about-the-origin.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-quarter-turn-anticlockwise-about-the-origin">
+        <stack label="stk-quarter-turn-anticlockwise-about-the-origin" source="stack/top/2-0-Measurement-Geometry/2-3-Rotation/2-3-1-Properties-of-Rotation/Quarter-turn-anticlockwise-about-the-origin.xml"/>
+    </exercise>
 
     <exercises xml:id="exercises-properties-of-rotation">
 

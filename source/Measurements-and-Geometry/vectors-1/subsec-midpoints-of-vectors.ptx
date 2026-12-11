@@ -457,7 +457,7 @@
                         </li>
                         <li xml:id="auto_94ul43pg">
                             <p xml:id="auto_okac2kx7">
-                                <m>N = \left( \frac{6+4}{2} ,\frac{2+6}{2}\right) = \left( \frac{10}{2} ,\frac{8}{2}\right) = (5,4)</m>
+                                <m>N = \left( \frac{2+6}{2} ,\frac{2+2}{2}\right) = \left( \frac{8}{2} ,\frac{4}{2}\right) = (4,2)</m>
                             </p>
                         </li>
                     </ol>
@@ -566,6 +566,18 @@
     <exercise xml:id="ex-finding-the-midpoint">
         <!--<title></title>-->
         <stack label="stk-finding-the-midpoint" source="stack/top/2-0-Measurement-Geometry/2-8-Vectors-I/2-8-9-Midpoint-of-a-Vector/Finding-the-midpoint.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-coordinates-of-a-midpoint">
+        <stack label="stk-coordinates-of-a-midpoint" source="stack/top/2-0-Measurement-Geometry/2-8-Vectors-I/2-8-9-Midpoint-of-a-Vector/Coordinates-of-a-midpoint.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-end-point-from-a-midpoint">
+        <stack label="stk-end-point-from-a-midpoint" source="stack/top/2-0-Measurement-Geometry/2-8-Vectors-I/2-8-9-Midpoint-of-a-Vector/End-point-from-a-midpoint.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-position-vector-of-a-midpoint">
+        <stack label="stk-position-vector-of-a-midpoint" source="stack/top/2-0-Measurement-Geometry/2-8-Vectors-I/2-8-9-Midpoint-of-a-Vector/Position-vector-of-a-midpoint.xml"/>
     </exercise>
     <xi:include href="../../resources-assessment.ptx" />
     <xi:include href="../../resources-reflection.ptx"/>

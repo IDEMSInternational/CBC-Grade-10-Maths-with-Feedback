@@ -112,7 +112,7 @@
     </axiom>
 
 
-    <p xml:id="auto_gxxksqaf"> A regular octagon is an 8-sided polygon with eight vertices (corners) and ten edges (sides).
+    <p xml:id="auto_gxxksqaf"> A regular octagon is an 8-sided polygon with eight vertices (corners) and eight edges (sides).
     </p>
     <activity xml:id="auto_88250qv0">
         <statement>
@@ -149,7 +149,7 @@
                             Draw the First Diameter
                         </p>
                         <ul>
-                            <li xml:id="auto_4pidwyu6">Use a ruler to draw a horizontal diameter (P0 to P5) passing through the center.</li>
+                            <li xml:id="auto_4pidwyu6">Use a ruler to draw a horizontal diameter (P0 to P4) passing through the center.</li>
                         </ul>
                     </li>
                     <li xml:id="auto_ypw1fbid">
@@ -351,6 +351,22 @@
 
     </insight>
 
+    <exercise xml:id="ex-calculating-the-area-of-a-given-8-sided-figure">
+        <stack label="stk-calculating-the-area-of-a-given-8-sided-figure" source="stack/top/2-0-Measurement-Geometry/2-5-Area-of-Polygons/Area-of-an-octagon/Calculating-the-area-of-a-given-8-sided-figure.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-finding-the-area-of-a-given-octagon-floor-tile">
+        <stack label="stk-finding-the-area-of-a-given-octagon-floor-tile" source="stack/top/2-0-Measurement-Geometry/2-5-Area-of-Polygons/Area-of-an-octagon/Finding-the-area-of-a-given-octagon-floor-tile.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-area-of-a-regular-octagon-from-its-circumradius">
+        <stack label="stk-area-of-a-regular-octagon-from-its-circumradius" source="stack/top/2-0-Measurement-Geometry/2-5-Area-of-Polygons/Area-of-an-octagon/Area-of-a-regular-octagon-from-its-circumradius.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-cost-of-tiling-an-octagonal-pavilion">
+        <stack label="stk-cost-of-tiling-an-octagonal-pavilion" source="stack/top/2-0-Measurement-Geometry/2-5-Area-of-Polygons/Area-of-an-octagon/Cost-of-tiling-an-octagonal-pavilion.xml"/>
+    </exercise>
+
     <axiom component="lesson-plan">
         <title>Phase 3: Practice and Application</title>
         <p xml:id="auto_bru4ixkv">
@@ -496,7 +512,7 @@
         </statement>
                 <solution>
             <p xml:id="auto_cel3k5sp">
-                There are 8 triangles since an octagon has 8 sides and the sum of interior angles of one triangle is <m>360 ^\circ</m>.
+                There are 8 triangles since an octagon has 8 sides, and the 8 angles at the centre <m>O</m> add up to <m>360^\circ</m>.
                 Area of Triangle <m>AOB = \frac{1}{2} ab \, \text{sin} \, 45^\circ </m> . 
             </p>
             <p xml:id="auto_wbbim6z9">

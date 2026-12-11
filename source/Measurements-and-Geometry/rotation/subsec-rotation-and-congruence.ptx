@@ -412,7 +412,7 @@
           Each pair of corresponding sides is equal: <m>AB=A'B'</m>, <m>BC=B'C'</m> and <m>CA=C'A'</m>. 
         </p>
         <p>
-          Therefore, by <alert>SSS</alert>, <m>\Delta ABC \equiv \Delta A'B'C'</m>. 
+          Therefore, by <alert>SSS</alert>, <m>\Delta ABC \cong \Delta A'B'C'</m>. 
           The rotation has repositioned the triangle without changing its size or shape, so the object and image are <term>directly congruent</term>.
         </p>
       </solution>
@@ -528,7 +528,7 @@
           </md>
         </p>
         <p>
-          All three pairs of corresponding sides are equal, so <m>\Delta ABC \equiv \Delta A'B'C'</m> by <alert>SSS</alert>. A clockwise rotation is just as rigid as an anticlockwise one, so the image is congruent to the object.
+          All three pairs of corresponding sides are equal, so <m>\Delta ABC \cong \Delta A'B'C'</m> by <alert>SSS</alert>. A clockwise rotation is just as rigid as an anticlockwise one, so the image is congruent to the object.
         </p>
       </solution>
     </example>
@@ -537,6 +537,22 @@
     <xi:include href="../../resources-checkpoint.ptx" />
     <exercise xml:id="ex-congruence-of-figures-using-transformations">
         <stack label="stk-congruence-of-figures-using-transformations" source="stack/top/2-0-Measurement-Geometry/2-3-Rotation/2-3-4-Rotation-and-Congruence/Congruence-of-Figures-Using-Transformations.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-direct-or-opposite-congruence-after-rotation">
+        <stack label="stk-direct-or-opposite-congruence-after-rotation" source="stack/top/2-0-Measurement-Geometry/2-3-Rotation/2-3-4-Rotation-and-Congruence/Direct-or-opposite-congruence-after-rotation.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-matching-parts-after-a-rotation">
+        <stack label="stk-matching-parts-after-a-rotation" source="stack/top/2-0-Measurement-Geometry/2-3-Rotation/2-3-4-Rotation-and-Congruence/Matching-parts-after-a-rotation.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-area-unchanged-by-rotation">
+        <stack label="stk-area-unchanged-by-rotation" source="stack/top/2-0-Measurement-Geometry/2-3-Rotation/2-3-4-Rotation-and-Congruence/Area-unchanged-by-rotation.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-can-a-rotation-map-one-triangle-onto-another">
+        <stack label="stk-can-a-rotation-map-one-triangle-onto-another" source="stack/top/2-0-Measurement-Geometry/2-3-Rotation/2-3-4-Rotation-and-Congruence/Can-a-rotation-map-one-triangle-onto-another.xml"/>
     </exercise>
 
     <exercises xml:id="exercises-identifying-congruence-in-rotation-using-objects-and-images">
@@ -596,7 +612,7 @@
               </li>
               <li>
                 <p>
-                  Each pair of corresponding sides is equal (<m>AB=A'B'</m>, <m>BC=B'C'</m>, <m>CA=C'A'</m>), so <m>\Delta ABC \equiv \Delta A'B'C'</m> by <alert>SSS</alert>. Rotation is a rigid transformation, so it preserves lengths and the image is congruent to the object.
+                  Each pair of corresponding sides is equal (<m>AB=A'B'</m>, <m>BC=B'C'</m>, <m>CA=C'A'</m>), so <m>\Delta ABC \cong \Delta A'B'C'</m> by <alert>SSS</alert>. Rotation is a rigid transformation, so it preserves lengths and the image is congruent to the object.
                 </p>
               </li>
             </ol>
@@ -644,7 +660,7 @@
               </li>
               <li>
                 <p>
-                  All corresponding sides are equal, so <m>\Delta PQR \equiv \Delta P'Q'R'</m> by <alert>SSS</alert>. A <m>180^\circ</m> rotation is a rigid transformation about the point <m>D</m>, so the object and image are congruent even though <m>D</m> is not the origin.
+                  All corresponding sides are equal, so <m>\Delta PQR \cong \Delta P'Q'R'</m> by <alert>SSS</alert>. A <m>180^\circ</m> rotation is a rigid transformation about the point <m>D</m>, so the object and image are congruent even though <m>D</m> is not the origin.
                 </p>
               </li>
             </ol>

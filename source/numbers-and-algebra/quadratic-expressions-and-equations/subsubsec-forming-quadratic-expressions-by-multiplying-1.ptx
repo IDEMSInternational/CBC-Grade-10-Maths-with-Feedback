@@ -502,6 +502,42 @@
         <!--<title></title>-->
         <stack label="stk-forming-a-quadratic-expression-from-the-area-of-a-rectangle" source="stack/top/1-0-Numbers-Algebra/Quadratic-Expressions-and-Equations-1/Quadratic-Expressions/Forming-Quadratic-Expressions-by-Multiplying-1/Forming-a-quadratic-expression-from-the-area-of-a-rectangle.xml"/>
     </exercise>
+
+    <exercise xml:id="ex-expanding-brackets-with-mixed-signs">
+        <stack label="stk-expanding-brackets-with-mixed-signs" source="stack/top/1-0-Numbers-Algebra/Quadratic-Expressions-and-Equations-1/Quadratic-Expressions/Forming-Quadratic-Expressions-by-Multiplying-1/Expanding-brackets-with-mixed-signs.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-expanding-two-brackets-with-coefficients">
+        <stack label="stk-expanding-two-brackets-with-coefficients" source="stack/top/1-0-Numbers-Algebra/Quadratic-Expressions-and-Equations-1/Quadratic-Expressions/Forming-Quadratic-Expressions-by-Multiplying-1/Expanding-two-brackets-with-coefficients.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-expanding-a-single-term-times-a-bracket">
+        <stack label="stk-expanding-a-single-term-times-a-bracket" source="stack/top/1-0-Numbers-Algebra/Quadratic-Expressions-and-Equations-1/Quadratic-Expressions/Forming-Quadratic-Expressions-by-Multiplying-1/Expanding-a-single-term-times-a-bracket.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-expanding-two-brackets-with-negative-terms">
+        <stack label="stk-expanding-two-brackets-with-negative-terms" source="stack/top/1-0-Numbers-Algebra/Quadratic-Expressions-and-Equations-1/Quadratic-Expressions/Forming-Quadratic-Expressions-by-Multiplying-1/Expanding-two-brackets-with-negative-terms.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-coefficients-of-an-expanded-product">
+        <stack label="stk-coefficients-of-an-expanded-product" source="stack/top/1-0-Numbers-Algebra/Quadratic-Expressions-and-Equations-1/Quadratic-Expressions/Forming-Quadratic-Expressions-by-Multiplying-1/Coefficients-of-an-expanded-product.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-area-of-a-rectangle-with-expressions">
+        <stack label="stk-area-of-a-rectangle-with-expressions" source="stack/top/1-0-Numbers-Algebra/Quadratic-Expressions-and-Equations-1/Quadratic-Expressions/Forming-Quadratic-Expressions-by-Multiplying-1/Area-of-a-rectangle-with-expressions.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-expanding-brackets-written-in-reverse-order">
+        <stack label="stk-expanding-brackets-written-in-reverse-order" source="stack/top/1-0-Numbers-Algebra/Quadratic-Expressions-and-Equations-1/Quadratic-Expressions/Forming-Quadratic-Expressions-by-Multiplying-1/Expanding-brackets-written-in-reverse-order.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-difference-of-two-products">
+        <stack label="stk-difference-of-two-products" source="stack/top/1-0-Numbers-Algebra/Quadratic-Expressions-and-Equations-1/Quadratic-Expressions/Forming-Quadratic-Expressions-by-Multiplying-1/Difference-of-two-products.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-expanding-a-constant-times-two-brackets">
+        <stack label="stk-expanding-a-constant-times-two-brackets" source="stack/top/1-0-Numbers-Algebra/Quadratic-Expressions-and-Equations-1/Quadratic-Expressions/Forming-Quadratic-Expressions-by-Multiplying-1/Expanding-a-constant-times-two-brackets.xml"/>
+    </exercise>
     
     <axiom component="lesson-plan">
         <title>Assessment / Evaluate</title>
@@ -550,7 +586,7 @@
         <exercise xml:id="auto_g6vln60l">
             <statement>
                 <p xml:id="auto_fgn82epi">
-                    Form a quadratic equation using the following terms:
+                    Expand and simplify each of the following to form a quadratic expression:
                     <ol xml:id="auto_pmr187el" marker="(i)" cols="2">
                         <li xml:id="auto_n7zucxc9">
                             <p xml:id="auto_3qhh7vq2">
@@ -621,6 +657,7 @@
 
         <exercise xml:id="auto_j9iryntt">
             <statement>
+                <p>Expand and simplify each of the following to form a quadratic expression:</p>
                 <p xml:id="auto_f4rkhr5s">
                     <ol xml:id="auto_ewl7xnx2" marker="(a)" cols="2">
                         <li xml:id="auto_hvrz2xla">
@@ -688,6 +725,7 @@
 
         <exercise xml:id="auto_mnhinhax">
             <statement>
+                <p>Expand and simplify each of the following to form a quadratic expression:</p>
                 <p xml:id="auto_prbjn2jo">
                     <ol xml:id="auto_305tz3we" marker="(i)" cols="2">
                         <li xml:id="auto_fp1nkh9c">
@@ -752,6 +790,7 @@
 
         <exercise xml:id="auto_dtlu03mc">
             <statement>
+                <p>Expand and simplify each of the following to form a quadratic expression:</p>
                 <p xml:id="auto_gund5ura">
                     <ol xml:id="auto_54d7jv83" marker="(a)" cols="2">
                         <li xml:id="auto_6ysos0zv">

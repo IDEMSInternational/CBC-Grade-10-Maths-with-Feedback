@@ -466,6 +466,18 @@
         <stack label="stk-grouped-mean-vs-actual-mean" source="stack/top/3-0-Statistics-Probability/Statistics-1/3-1-3-Measures-of-Central-Tendency/3-1-3-2-Grouped-Data-for-Measures-of-Central-Tendency/Grouped-mean-vs-actual-mean.xml"/>
     </exercise>
 
+    <exercise xml:id="ex-estimated-mean-of-grouped-data">
+        <stack label="stk-estimated-mean-of-grouped-data" source="stack/top/3-0-Statistics-Probability/Statistics-1/3-1-3-Measures-of-Central-Tendency/3-1-3-2-Grouped-Data-for-Measures-of-Central-Tendency/Estimated-mean-of-grouped-data.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-missing-frequency-from-the-estimated-mean">
+        <stack label="stk-missing-frequency-from-the-estimated-mean" source="stack/top/3-0-Statistics-Probability/Statistics-1/3-1-3-Measures-of-Central-Tendency/3-1-3-2-Grouped-Data-for-Measures-of-Central-Tendency/Missing-frequency-from-the-estimated-mean.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-estimated-mean-with-unequal-classes">
+        <stack label="stk-estimated-mean-with-unequal-classes" source="stack/top/3-0-Statistics-Probability/Statistics-1/3-1-3-Measures-of-Central-Tendency/3-1-3-2-Grouped-Data-for-Measures-of-Central-Tendency/Estimated-mean-with-unequal-classes.xml"/>
+    </exercise>
+
     <axiom component="lesson-plan">
         <title>Assessment</title>
         <p xml:id="auto_3xo494hz">
@@ -533,10 +545,10 @@
                     <m>\sum f = 40</m>
                 </p>
                 <p xml:id="auto_tpxa64wc">
-                    <m>\sum fx = (14.5 \times 5) + (24.5 \times 8) + (34.5 \times 15) + (44.5 \times 10) + (54.5 \times 2) = 1330</m>
+                    <m>\sum fx = (14.5 \times 5) + (24.5 \times 8) + (34.5 \times 15) + (44.5 \times 10) + (54.5 \times 2) = 1340</m>
                 </p>
                 <p xml:id="auto_zhycnjjg">
-                    Mean <m>= \frac{1330}{40} = 33.25</m> kg.
+                    Mean <m>= \frac{1340}{40} = 33.5</m> kg.
                 </p>
             </answer>
         </exercise>

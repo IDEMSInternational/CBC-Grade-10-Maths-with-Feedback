@@ -218,6 +218,26 @@
         </p>
     </insight>
 
+    <exercise xml:id="ex-finding-the-height-of-a-building-using-angle-of-elevation">
+        <stack label="stk-finding-the-height-of-a-building-using-angle-of-elevation" source="stack/top/2-0-Measurement-Geometry/2-4-Trigonometry-1/Trigonometry-in-Real-Life/Finding-the-height-of-a-building-using-angle-of-elevation.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-finding-the-height-of-a-tower-using-two-angles-of-elevation">
+        <stack label="stk-finding-the-height-of-a-tower-using-two-angles-of-elevation" source="stack/top/2-0-Measurement-Geometry/2-4-Trigonometry-1/Trigonometry-in-Real-Life/Finding-the-height-of-a-tower-using-two-angles-of-elevation.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-length-of-a-ramp-for-a-given-rise">
+        <stack label="stk-length-of-a-ramp-for-a-given-rise" source="stack/top/2-0-Measurement-Geometry/2-4-Trigonometry-1/Trigonometry-in-Real-Life/Length-of-a-ramp-for-a-given-rise.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-width-of-a-river-using-a-tangent">
+        <stack label="stk-width-of-a-river-using-a-tangent" source="stack/top/2-0-Measurement-Geometry/2-4-Trigonometry-1/Trigonometry-in-Real-Life/Width-of-a-river-using-a-tangent.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-safe-position-for-a-ladder">
+        <stack label="stk-safe-position-for-a-ladder" source="stack/top/2-0-Measurement-Geometry/2-4-Trigonometry-1/Trigonometry-in-Real-Life/Safe-position-for-a-ladder.xml"/>
+    </exercise>
+
     <!-- EXAMPLES SECTION -->
          <axiom component="lesson-plan">
         <title>Phase 3: Practice and Application</title>
@@ -1029,7 +1049,7 @@
         <exercise xml:id="ex-guy-wire">
             <statement>
                 <p xml:id="auto_nsh96cfq">
-                    A Safaricom mobile network tower in Kitale is held in place by a wire attached to the top of the tower 
+                    A mobile network tower in Kitale is held in place by a wire attached to the top of the tower 
                     and anchored to the ground <m>18\,\text{m}</m> from the base. If the wire makes an angle of <m>65^\circ</m> with the ground, find:
                 </p>
                 <p xml:id="auto_z1p0d4z6">

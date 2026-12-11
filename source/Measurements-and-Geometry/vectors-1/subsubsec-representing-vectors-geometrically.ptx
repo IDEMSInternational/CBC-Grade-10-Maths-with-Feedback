@@ -20,7 +20,7 @@
         <dl>
             <li xml:id="auto_9j3wsac1">
                 <title>Specific Learning Outcome</title>
-                <p xml:id="auto_e5edycr4">Add vectors in different situations</p>
+                <p xml:id="auto_e5edycr4">Represent vectors geometrically in different situations</p>
             </li>
             <li xml:id="auto_t1t9x1bu" component="lesson-plan">
                 <title>Grade Level</title>
@@ -171,6 +171,26 @@
             Additionally, a vector can also be represented using a single small letter,such as  <m>\mathbf{a}</m> or <m>\underset{\sim}{\mathbf{a}}</m>.
         </p>
     </insight>
+
+    <exercise xml:id="ex-determining-components-of-a-resultant-vector-and-it-s-magnitude">
+        <stack label="stk-determining-components-of-a-resultant-vector-and-it-s-magnitude" source="stack/top/2-0-Measurement-Geometry/2-8-Vectors-I/Representing-vectors-geometrically/Determining-components-of-a-resultant-vector-and-it-s-magnitude.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-representing-vectors-geometrically-2">
+        <stack label="stk-representing-vectors-geometrically-2" source="stack/top/2-0-Measurement-Geometry/2-8-Vectors-I/Representing-vectors-geometrically/Representing-vectors-geometrically.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-column-vector-from-a-description-of-movement">
+        <stack label="stk-column-vector-from-a-description-of-movement" source="stack/top/2-0-Measurement-Geometry/2-8-Vectors-I/Representing-vectors-geometrically/Column-vector-from-a-description-of-movement.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-components-of-a-vector-drawn-at-an-angle">
+        <stack label="stk-components-of-a-vector-drawn-at-an-angle" source="stack/top/2-0-Measurement-Geometry/2-8-Vectors-I/Representing-vectors-geometrically/Components-of-a-vector-drawn-at-an-angle.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-describing-a-column-vector">
+        <stack label="stk-describing-a-column-vector" source="stack/top/2-0-Measurement-Geometry/2-8-Vectors-I/Representing-vectors-geometrically/Describing-a-column-vector.xml"/>
+    </exercise>
 
     <axiom component="lesson-plan">
         <title>Phase 2: Structured Instruction (10 minutes)</title>

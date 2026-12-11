@@ -584,16 +584,16 @@
                             <m>\text{u}</m> is the initial velocity (<m>40 \, \text{ m/s}</m>, from the graph)
                         </p>
                         <p xml:id="auto_g2xqp0um">
-                            <m>\text{t}</m> is the time taken during deceleration (<m>10 \, \text{ seconds}</m>).
+                            <m>\text{t}</m> is the time taken during deceleration (<m>45 - 10 - 15 = 20 \, \text{ seconds}</m>).
                         </p>
                         <p xml:id="auto_t1s5ifyw">
                             <md>
-                                <mrow> \amp \frac{0 - 40}{10}</mrow>
-                                <mrow>= \amp -4 \,\text{ m/s²}</mrow>
+                                <mrow> \amp \frac{0 - 40}{20}</mrow>
+                                <mrow>= \amp -2 \,\text{ m/s²}</mrow>
                             </md>
                         </p>
                         <p xml:id="auto_qur0xmo9">
-                            Therefore, the object is decelerating at  <m> 4 \,\text{ m/s²}</m>
+                            Therefore, the object is decelerating at  <m> 2 \,\text{ m/s²}</m>
                         </p>
                     </li>
                 </ol>
@@ -610,6 +610,18 @@
              <exercise xml:id="ex-finding-distance-and-acceleration-from-a-velocity-time-graph">
                <stack label="stk-finding-distance-and-acceleration-from-a-velocity-time-graph" source="stack/top/2-0-Measurement-Geometry/2-9-Linear-Motion/Velocity-Time-Graph/Finding-distance-and-acceleration-from-a-velocity–time-graph.xml"/>
             </exercise>
+
+    <exercise xml:id="ex-gradient-and-area-of-a-velocity-time-graph">
+        <stack label="stk-gradient-and-area-of-a-velocity-time-graph" source="stack/top/2-0-Measurement-Geometry/2-9-Linear-Motion/Velocity-Time-Graph/Gradient-and-area-of-a-velocity-time-graph.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-triangular-velocity-time-graph">
+        <stack label="stk-triangular-velocity-time-graph" source="stack/top/2-0-Measurement-Geometry/2-9-Linear-Motion/Velocity-Time-Graph/Triangular-velocity-time-graph.xml"/>
+    </exercise>
+
+    <exercise xml:id="ex-constant-speed-then-braking">
+        <stack label="stk-constant-speed-then-braking" source="stack/top/2-0-Measurement-Geometry/2-9-Linear-Motion/Velocity-Time-Graph/Constant-speed-then-braking.xml"/>
+    </exercise>
 
  <axiom component="lesson-plan">
         <title>Assessment / Evaluate </title>
