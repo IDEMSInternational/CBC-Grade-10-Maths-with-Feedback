@@ -6,7 +6,7 @@
 // once there is one. Feedback goes to REPOSITORY's issues. Readers without a GitHub account send theirs through
 // RELAY, a copy of the tool's relay/ web app, which posts as the GitHub account BOT.
 (function () {
-  const TOOL = "https://cdn.jsdelivr.net/gh/IDEMSInternational/feedback-tool@79971258bd0ee2bc55393c141814ae71c4b537ea/web/";
+  const TOOL = "https://cdn.jsdelivr.net/gh/IDEMSInternational/feedback-tool@1887a64015c98c142c95dcbf4d3f1e79cb2f29ea/web/";
   const REPOSITORY = "IDEMSInternational/CBC-Grade-10-Maths-with-Feedback";
   const RELAY = "https://script.google.com/macros/s/AKfycbzZXpIhfpd7Nyxk2Mw437hdz4XYe_aYtrGB95hmyvDp6cfhrSsAhjERnE2GXHHZbzIx/exec";
   const BOT = "idems-feedback-bot";
