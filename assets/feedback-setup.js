@@ -8,8 +8,8 @@
 (function () {
   const TOOL = "https://cdn.jsdelivr.net/gh/IDEMSInternational/feedback-tool@79971258bd0ee2bc55393c141814ae71c4b537ea/web/";
   const REPOSITORY = "IDEMSInternational/CBC-Grade-10-Maths-with-Feedback";
-  const RELAY = "";
-  const BOT = "";
+  const RELAY = "https://script.google.com/macros/s/AKfycbzZXpIhfpd7Nyxk2Mw437hdz4XYe_aYtrGB95hmyvDp6cfhrSsAhjERnE2GXHHZbzIx/exec";
+  const BOT = "idems-feedback-bot";
 
   const tag = document.createElement("script");
   tag.src = TOOL + "start.js";
