@@ -11,4 +11,4 @@ jobs:
     if: startsWith(github.event.issue.title, '[feedback]')
     runs-on: ubuntu-latest
     steps:
-      - uses: IDEMSInternational/feedback-tool/action@4e50ad1d51e6f9f034effd16c499b6952ac89bb6
+      - uses: IDEMSInternational/feedback-tool/action@79971258bd0ee2bc55393c141814ae71c4b537ea
